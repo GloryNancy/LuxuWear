@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Checkout | LuxeWear</title>
+<style>
+body{
+    font-family: Arial;
+    background:#f3fbf6;
+    padding:30px;
+}
+
+h2{
+    text-align:center;
+    color:#7f8f74;
+}
+
+form{
+    max-width:400px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#7f8f74;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#7f8f74;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Enter Delivery Details</h2>
+
+<form onsubmit="placeOrder(event)">
+    <input type="text" placeholder="Full Name" required>
+    <input type="text" placeholder="Phone Number" required>
+    <textarea placeholder="Address" required></textarea>
+    <button type="submit">Confirm Order</button>
+</form>
+
+<script>
+function placeOrder(event){
+    event.preventDefault();
+    alert("Order Placed Successfully 💚");
+    localStorage.removeItem("cart");
+    window.location.href="shop.html";
+}
+</script>
+
+</body>
+</html>
